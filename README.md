@@ -1,3 +1,5 @@
+**This project is archived and no longer maintained.**
+
 # meta-mender-usrp
 
 This Yocto layer contains recipes which enable support of building the Mender client for NI USRP devices.
